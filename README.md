@@ -43,13 +43,13 @@ I'm **Amir** — a full-stack engineer who has been building software for most o
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=its-devamir&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=its-devamir&layout=compact&theme=tokyonight)
+[![GitHub Followers](https://img.shields.io/github/followers/its-devamir?style=flat-square&color=58A6FF)](https://github.com/its-devamir?tab=followers)
+[![Total Stars](https://img.shields.io/github/stars/its-devamir?style=flat-square&color=58A6FF)](https://github.com/its-devamir?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fits-devamir&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=58A6FF)](https://github.com/its-devamir?tab=repositories)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=its-devamir&theme=tokyonight)
-![Trophies](https://github-profile-trophy.vercel.app/?username=its-devamir&theme=tokyonight&no-frame=true&row=1&column=6)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=its-devamir&theme=tokyo-night)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=its-devamir)
 
 </div>
 
